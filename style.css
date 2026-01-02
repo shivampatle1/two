@@ -1,0 +1,28 @@
+.shop {
+  display: flex;
+  min-height: 100vh;
+}
+
+.categories {
+  width: 220px;
+  background: #222;
+  color: white;
+  padding: 20px;
+}
+
+.product-area {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 30px;
+  flex: 1;
+}
+
+.item {
+  flex: 1 1 200px;
+  height: 150px;
+  background: #ddd;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
